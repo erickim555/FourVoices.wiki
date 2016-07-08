@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="744.09448819"
+   height="1052.3622047"
+   id="svg3636"
+   version="1.1"
+   inkscape:version="0.48.3.1 r9886"
+   sodipodi:docname="007.svg">
+  <defs
+     id="defs3638" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.49497475"
+     inkscape:cx="481.05053"
+     inkscape:cy="470.36354"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1600"
+     inkscape:window-height="824"
+     inkscape:window-x="0"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata3641">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <image
+       y="57.505043"
+       x="-182.07143"
+       id="image3852"
+       xlink:href="file:///home/ekim/git_ek/FourVoices.wiki/quick_start/imgs/pngs/007.png"
+       height="664"
+       width="1027"
+       inkscape:export-filename="/home/ekim/git_ek/FourVoices.wiki/quick_start/imgs/007.png"
+       inkscape:export-xdpi="150"
+       inkscape:export-ydpi="150" />
+    <g
+       transform="matrix(-0.8660254,0.5,-0.5,-0.8660254,59.839635,1349.2548)"
+       id="g3565"
+       inkscape:export-filename="/home/ekim/git_ek/FourVoices.wiki/quick_start/imgs/007.png"
+       inkscape:export-xdpi="150"
+       inkscape:export-ydpi="150">
+      <path
+         transform="matrix(1.5712294,0,0,1.1183529,139.85279,62.17726)"
+         inkscape:transform-center-x="-4.5526958"
+         d="m -377.26395,691.23267 -13.65809,7.8855 -13.65808,7.8855 0,-15.771 0,-15.77101 13.65809,7.88551 z"
+         inkscape:randomized="0"
+         inkscape:rounded="0"
+         inkscape:flatsided="false"
+         sodipodi:arg2="1.0471976"
+         sodipodi:arg1="0"
+         sodipodi:r2="9.1053925"
+         sodipodi:r1="18.210785"
+         sodipodi:cy="691.23267"
+         sodipodi:cx="-395.47473"
+         sodipodi:sides="3"
+         id="path5227-9-6"
+         style="fill:#0000ff;fill-opacity:1;stroke:#000000;stroke-width:0.75438106;stroke-linecap:butt;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+         sodipodi:type="star" />
+      <rect
+         style="fill:#0000ff;fill-opacity:1;stroke:#000000;stroke-width:0.99401498;stroke-linecap:butt;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none;stroke-dashoffset:0"
+         id="rect3182-5-9-7"
+         width="67.186501"
+         height="17.820749"
+         x="-561.37329"
+         y="827.10254" />
+      <rect
+         y="827.87854"
+         x="-498.04532"
+         height="16.28101"
+         width="5.6543341"
+         id="rect5229-2-3"
+         style="fill:#0000ff;fill-opacity:1;stroke:none" />
+      <rect
+         y="825.54114"
+         x="-495.0694"
+         height="20.992954"
+         width="5.6543341"
+         id="rect5229-5-6-3"
+         style="fill:#0000ff;fill-opacity:1;stroke:none" />
+    </g>
+  </g>
+</svg>
