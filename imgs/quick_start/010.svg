@@ -15,7 +15,10 @@
    id="svg4460"
    version="1.1"
    inkscape:version="0.48.3.1 r9886"
-   sodipodi:docname="010.svg">
+   sodipodi:docname="010.svg"
+   inkscape:export-filename="/home/ekim/git_ek/FourVoices.wiki/imgs/quick_start/010.png"
+   inkscape:export-xdpi="150"
+   inkscape:export-ydpi="150">
   <defs
      id="defs4462" />
   <sodipodi:namedview
@@ -25,14 +28,14 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.49497475"
-     inkscape:cx="130.67205"
-     inkscape:cy="541.18739"
+     inkscape:zoom="0.9899495"
+     inkscape:cx="104.6674"
+     inkscape:cy="700.7283"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
-     inkscape:window-width="1600"
-     inkscape:window-height="824"
+     inkscape:window-width="1920"
+     inkscape:window-height="1124"
      inkscape:window-x="0"
      inkscape:window-y="24"
      inkscape:window-maximized="1" />
@@ -44,7 +47,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -53,18 +56,14 @@
      inkscape:groupmode="layer"
      id="layer1">
     <image
-       sodipodi:absref="/home/ekim/git_ek/FourVoices.wiki/imgs/quick_start/pngs/010.png"
-       xlink:href="pngs/010.png"
-       inkscape:export-ydpi="150"
-       inkscape:export-xdpi="150"
-       inkscape:export-filename="/home/ekim/git_ek/FourVoices.wiki/quick_start/imgs/010.png"
-       width="1225"
-       height="659"
-       id="image4724"
-       x="-152.5"
-       y="11.43361" />
+       y="180.25034"
+       x="-189.80705"
+       id="image3047"
+       xlink:href="file:///home/ekim/git_ek/FourVoices.wiki/imgs/quick_start/pngs/010.png"
+       height="528"
+       width="816" />
     <g
-       transform="matrix(-1,0,0,-1,-455.28632,943.06246)"
+       transform="matrix(-1,0,0,-1,-489.63151,1112.7681)"
        id="g3565"
        inkscape:export-filename="/home/ekim/git_ek/FourVoices.wiki/quick_start/imgs/010.png"
        inkscape:export-xdpi="150"
