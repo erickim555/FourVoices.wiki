@@ -23,7 +23,7 @@ This includes being able to compose (**"realize"**) four-part pieces that follow
 
 ## How to use FourVoices?
 
-Check out the Quick Start here: [Quick Start](Quick-Start.md)
+Check out the Quick Start here: [Quick Start](https://github.com/erickim555/FourVoices/wiki/Quick-Start)
 
 ## How does FourVoices work?
 
