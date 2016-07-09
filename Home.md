@@ -1,8 +1,6 @@
 # FourVoices Wiki
 
-![FourVoices](imgs/home/001_horiz.png)
-
-![001](imgs/quick_start/001.png)
+![FourVoices](https://raw.githubusercontent.com/wiki/erickim555/FourVoices/imgs/quick_start/001.png)
 
 ## What is FourVoices?
 
