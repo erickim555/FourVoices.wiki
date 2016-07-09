@@ -19,7 +19,9 @@ We will add our chord progression to the score, and then ask FourVoices to **aut
 
 To add a chord to the score, we click the **Add Chord** button, which brings up a new window:
 
-![002](imgs/quick_start/002.png)
+<a href="imgs/quick_start/002.png" alt="002">
+   <img src="imgs/quick_start/002.png">
+</a>
 
 In this window, we will create the first chord -- Dmin7 -- by filling in each field as follows:
 
@@ -32,7 +34,9 @@ In this window, we will create the first chord -- Dmin7 -- by filling in each fi
 To fill in the **Modifiers** field, we click the **Insert Modifier..** button, which brings up a new window.
 Select the **minor** and **7** (minor seventh) modifiers, then click **OK**.
 
-![003](imgs/quick_start/003.png)
+<a href="imgs/quick_start/003.png" alt="003">
+   <img src="imgs/quick_start/003.png">
+</a>
 
 ### Harmonic Function
 
@@ -43,16 +47,23 @@ In this chord progression -- Dmin7 - G7 - C -- the Dmin7 serves a predominant ro
 
 First, we click the **Insert Function...** button:
 
-![004a](imgs/quick_start/004a.png)
+<a href="imgs/quick_start/004a.png" alt="004a">
+   <img src="imgs/quick_start/004a.png">
+</a>
 
 This opens up a new window, allowing us to select either **Tonic**, **Predominant**, or **Dominant**.
 Since Dmin7 is a predominant chord, we click the **Predominant** button, and click **OK**.
 
-![004](imgs/quick_start/004.png)
+<a href="imgs/quick_start/004.png" alt="004">
+   <img src="imgs/quick_start/004.png">
+</a>
 
 Now that we have fully described the Dmin7 chord, we click **OK** to add it to the current score.
 
-![005](imgs/quick_start/005.png)
+<a href="imgs/quick_start/005.png" alt="005">
+   <img src="imgs/quick_start/005.png">
+</a>
+
 
 ## Add Remaining Chords
 
@@ -68,11 +79,15 @@ The C chord should be defined as:
 * **Modifiers**: Major
 * **Harmonic Function**: Tonic
 
-![006](imgs/quick_start/006.png)
+<a href="imgs/quick_start/006.png" alt="006">
+   <img src="imgs/quick_start/006.png">
+</a>
 
 Each chord shows up in the score as text as they are added (Blue arrow):
 
-![007](imgs/quick_start/007.png)
+<a href="imgs/quick_start/007.png" alt="007">
+   <img src="imgs/quick_start/007.png">
+</a>
 
 ## Generate Music
 
@@ -80,7 +95,9 @@ Now that we have added the chord progression, let's generate some music!
 
 To ask FourVoices to **automatically generate music** for the chord progression, click the **Solve...** button:
 
-![008](imgs/quick_start/008.png)
+<a href="imgs/quick_start/008.png" alt="008">
+   <img src="imgs/quick_start/008.png">
+</a>
 
 FourVoices will then generate parts for the soprano, alto, tenor, and bass voices.
 In particular, these parts are guaranteed to follow the rules of **four-part writing**.
@@ -92,11 +109,15 @@ To listen to the music, click the **Play solution** button.
 
 _Note_: Playback requires Mingus and Fluidsynth. See the Prerequisites section of the README.md file for more information.
 
-![009](imgs/quick_start/009.png)
+<a href="imgs/quick_start/009.png" alt="009">
+   <img src="imgs/quick_start/009.png">
+</a>
 
 FourVoices will generate **multiple harmonizations** for the given chord progression: click the **Next solution...** and **Previous solution..** buttons to browse through the different harmonizations:
 
-![010](imgs/quick_start/010.png)
+<a href="imgs/quick_start/010.png" alt="010">
+   <img src="imgs/quick_start/010.png">
+</a>
 
 ## Conclusion
 
