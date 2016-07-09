@@ -8,7 +8,7 @@ In particular, we will ask FourVoices to generate music for the following popula
 
 Open FourVoices by running `main.py`. The following window should pop up:
 
-![Meow](imgs/quick_start/001.png)
+![001](imgs/quick_start/001.png)
 
 This is FourVoices. 
 We will add our chord progression to the score, and then ask FourVoices to **automatically generate music** that follows the chord progression.

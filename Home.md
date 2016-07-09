@@ -2,6 +2,8 @@
 
 ![FourVoices](imgs/home/001_horiz.png)
 
+![001](imgs/quick_start/001.png)
+
 ## What is FourVoices?
 
 FourVoices is software that combines **artificial intelligence** and **music theory** to automatically generate music.
