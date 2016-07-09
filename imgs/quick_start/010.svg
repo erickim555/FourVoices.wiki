@@ -44,7 +44,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -53,15 +53,16 @@
      inkscape:groupmode="layer"
      id="layer1">
     <image
-       y="11.43361"
-       x="-152.5"
-       id="image4724"
-       xlink:href="file:///home/ekim/git_ek/FourVoices.wiki/quick_start/imgs/pngs/010.png"
-       height="659"
-       width="1225"
-       inkscape:export-filename="/home/ekim/git_ek/FourVoices.wiki/quick_start/imgs/010.png"
+       sodipodi:absref="/home/ekim/git_ek/FourVoices.wiki/imgs/quick_start/pngs/010.png"
+       xlink:href="pngs/010.png"
+       inkscape:export-ydpi="150"
        inkscape:export-xdpi="150"
-       inkscape:export-ydpi="150" />
+       inkscape:export-filename="/home/ekim/git_ek/FourVoices.wiki/quick_start/imgs/010.png"
+       width="1225"
+       height="659"
+       id="image4724"
+       x="-152.5"
+       y="11.43361" />
     <g
        transform="matrix(-1,0,0,-1,-455.28632,943.06246)"
        id="g3565"
